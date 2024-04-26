@@ -13,12 +13,15 @@
 ```
 Teniendo en cuenta la cantidad de apariciones para cada letra se ha obtado por la
 siguiente estructura para las puntuaciones:
-* 1 punto: E ×13, A ×12, I ×8, R ×8, S ×8, N ×6, O ×5, T ×5, L ×4, U ×4
-* 2 puntos: C ×3, D ×3, M ×3
-* 3 puntos: B ×2, G ×2, P ×2
-* 4 puntos: F ×1, V ×1
-* 8 puntos: H ×1, J ×1, Q ×1, Z ×1
-* 10 puntos: Ç ×1, L·L ×1, NY ×1, X ×1
+* 1 punto: E, A, I, R, S, N, O, T, L, U
+* 2 puntos: C, D, M
+* 3 puntos: B, G, P
+* 4 puntos: F, V
+* 8 puntos: H, J, Q, Z
+* 10 puntos: Ç, L·L, NY, X
+
+### Algoritmo para el calculo de puntuacion:
+> puntuacion_palabra = sumatorio_puntuacion_letras * longitud_palabra // 2
 
 # Apariciones de letras en el rosco
 * Vocales: 2553931
@@ -27,5 +30,16 @@ siguiente estructura para las puntuaciones:
 * Total de letras: 28
 * Palabra mas larga: DODECASIL·LABIQUES
 
+Con estos datos se ha tomado la decision de que el rosco tenga siempre 8 letras.
+
 Vocales:
-2 fijas y porcentualmente pueden aparecer 3, 4, y 5. Cada vocal a partir de la segunda tendra menos posibilidades de aparecer
+* 2 fijas.
+* 40% de probabilidades para la tercera.
+* 20% de probabilidades para la cuarta.
+* 10% de probabilidades para la quinta.
+
+Consonantes:
+* 3 fijas.
+* 60% de probabilidades para la cuarta.
+* 80% de probabilidades para la quinta.
+* 90% de probabilidades para la sexta.
