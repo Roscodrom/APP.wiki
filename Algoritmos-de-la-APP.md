@@ -21,7 +21,7 @@ siguiente estructura para las puntuaciones:
 * 10 puntos: Ç, L·L, NY, X
 
 ### Algoritmo para el calculo de puntuacion:
-> puntuacion_palabra = sumatorio_puntuacion_letras * longitud_palabra // 2
+> puntuacion_palabra = sumatorio_puntuacion_letras * (longitud_palabra // 2)
 
 # Apariciones de letras en el rosco
 * Vocales: 2553931
